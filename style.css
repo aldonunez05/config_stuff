@@ -44,6 +44,9 @@ window#waybar.empty #window { background: transparent; border: none; }
 #battery.critical { color: #f38ba8; animation: blink 1s infinite alternate; }
 @keyframes blink { to { color: #1e1e2e; background: #f38ba8; } }
 
+#bluetooth {color: #89dceb;}
+#bluetooth.disabled { color: #6c7086; }
+
 tooltip {
   background: #1e1e2e;
   border: 1px solid #cba6f7;

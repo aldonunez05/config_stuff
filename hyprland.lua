@@ -370,5 +370,7 @@ hl.window_rule({
 
 hl.on("hyprland.start", function()
 	hl.exec_cmd("waybar")
+    hl.exec_cmd("swaybg -i ~/Downloads/wp.jpg -m fill")
 end)
+
 
