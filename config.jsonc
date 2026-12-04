@@ -20,7 +20,7 @@
   "hyprland/window": { "max-length": 40, "separate-outputs": true },
 
   "clock": {
-    "format": "󰥔  {:%H:%M}",
+    "format": "󰥔  {:%I:%M %p}",
     "format-alt": "󰃭  {:%a %b %d}",
     "tooltip-format": "<tt>{calendar}</tt>"
   },
